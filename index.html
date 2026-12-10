@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Room — Projects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="intro" aria-hidden="true"><div class="bg"></div><img id="introLogo" src="imgs/desk.jfif.jpg" alt=""></div>
+
+<header id="hdr"><div class="wrap bar">
+  <a class="brand" href="#" data-home aria-label="Digital Room"><img src="imgs/desk.jfif.jpg" alt="Digital Room"></a>
+  <nav>
+    <a href="#" data-go="projects" class="hide-s" data-i="nav_projects"></a>
+    <a href="#" data-go="contact" class="hide-s" data-i="nav_contact"></a>
+    <button class="lang" id="langBtn" aria-label="Language">العربية</button>
+  </nav>
+</div></header>
+
+<main>
+<div id="home">
+  <div class="hero"><div class="wrap grid">
+    <div>
+      <div class="eyebrow" data-i="eyebrow"></div>
+      <h1 id="h1"></h1>
+      <p class="sub" data-i="sub"></p>
+      <a class="cta" href="#" data-go="projects"><span data-i="cta"></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v16m0 0l-6-6m6 6l6-6"/></svg></a>
+    </div>
+    <div class="scroll"><i></i><span data-i="scroll"></span></div>
+  </div></div>
+
+  <section id="projects"><div class="wrap">
+    <div class="sec-head rv"><h2 data-i="sel"></h2><span class="count" id="count"></span></div>
+    <div class="projects" id="grid"></div>
+  </div></section>
+</div>
+
+<div id="detail"><div class="wrap" id="detailInner"></div><section style="padding-block:40px"></section></div>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2 class="rv" data-i="q"></h2>
+  <div class="btns rv">
+    <a class="btn2 btn-wa" id="wa" href="#" target="_blank" rel="noopener">
+      <svg width="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm5.4 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.400 0 .6l-.4.600c-.2.200-.3.400-.1.700.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.7-.1l.9-1.100c.2-.3.400-.2.700-.1l1.800.9c.3.100.5.200.5.300.1.200.1.800-.1 1.200z"/></svg>
+      <span data-i="wa"></span></a>
+    <a class="btn2 btn-ln" id="site" href="#" target="_blank" rel="noopener"><span data-i="site"></span></a>
+  </div>
+  <p class="phone-txt" id="phoneTxt"></p>
+</div></section>
+</main>
+<footer><span>©️ <span id="yr"></span> Digital Room</span><span data-i="foot"></span></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
